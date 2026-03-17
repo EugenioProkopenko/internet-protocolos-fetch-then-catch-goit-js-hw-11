@@ -1,1 +1,1 @@
-{"version":3,"file":"index.js","sources":[],"sourcesContent":[],"names":[],"mappings":""}
+{"version":3,"file":"index.js","sources":["../src/js/pixabay-api.js","../src/main.js"],"sourcesContent":["export function saludar() {\n    console.log(\"Hola\");\n}\nsaludar();","import { saludar } from \"./js/pixabay-api\";\n\n\n\n\n\n//!=============================\n"],"names":["saludar"],"mappings":"kCAAO,SAASA,GAAU,CACtB,QAAQ,IAAI,MAAM,CACtB,CACAA,EAAS,ECGT;"}
