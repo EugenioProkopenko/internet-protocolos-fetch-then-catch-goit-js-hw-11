@@ -1,2 +1,2 @@
-import"./assets/hero-Cse70zdW.js";function o(){console.log("Hola")}o();//!=============================
+import"./assets/hero-Cse70zdW.js";import{a as c}from"./assets/vendor-Dl2X3eg5.js";const t=c.create({baseURL:"https://q10gsl5s9d.execute-api.us-east-1.amazonaws.com"}),o=async()=>t.get("/public/students").then(e=>e.data),n=async e=>t.delete(`/public/students/${e}`).then(s=>s.data);n("69b982c8acc4b3616f1ee3ef").then(e=>console.log(e)).catch(e=>console.error(e));o().then(e=>console.log(e)).catch(e=>console.error(e));//!=============================
 //# sourceMappingURL=index.js.map
