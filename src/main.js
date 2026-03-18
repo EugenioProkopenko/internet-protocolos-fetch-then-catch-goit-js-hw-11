@@ -1,7 +1,9 @@
-import { saludar } from "./js/pixabay-api";
-
-
-
-
+import { 
+    getStudents,
+    createStudent,
+    updateStudent,
+    replaceStudent,
+    deleteStudents
+ } from "./js/pixabay-api";
 
 //!=============================
